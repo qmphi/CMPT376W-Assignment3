@@ -9,7 +9,7 @@ These instructions are for undergraduate computing students and new technical in
 
 ## Getting the program
 
-Get LogLens by going to this repository's front page and look for the green button labeled code and clicking download ZIP. Then extract it to the root of your project directory. Make sure your terminal is also in the root of project directory where you extracted loglens.py. Once done you can move on to the next step.
+Get LogLens by going to this repository's front page and look for the green button labeled code and clicking download ZIP. Then extract it to the root of your project directory. Make sure your terminal is also in the root of your project directory where you extracted loglens.py. Once done you can move on to the next step.
 
 ## Running a check
 
