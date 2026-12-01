@@ -12,20 +12,49 @@ Refer to [INSTALL.md](docs/INSTALL.md) for full setup instructions.
 
 ## Get started
 
-First, get the project files from GitHub. Then install the program using `pip install log-lens` and run it by typing `loglens`. If you can't make it work, see docs/INSTALL.md. You probably won't need those instructions.
-
-## Using the program
-
-Run the following command after you have found the correct folder:
-
-`loglens --input mylog.csv --severity error`
-
-The software scans your log, fixes mistakes, and shows you what went wrong. You will see a number once it is finished. You can also run it on real production files without worrying about any side effects.
+To get started, et the project files by cloning this repository or downloading it as a ZIP file from GitHub, then extract the ZIP if you downloaded one. Next open a terminal in the repository root (contains `loglens.py`). Continue to [Using the program](#using-the-program)
 
 ## Input format
 
-The input should be a CSV file. Log files tend to have fields describing the time and what happened, but LogLens is flexible and will work with whatever columns your monitoring system uses. A small example is included somewhere in this repository.
+It expects CSV column headers named exactly timestamp, level (`INFO`, `WARN`, or `ERROR`), and message.
+
+A sample file is included at `data/sample_logs.csv`.
+
+## Using the program
+
+From the repository root:
+
+```bash
+python loglens.py --file data/sample_logs.csv --level ERROR
+```
+
+Expected result:
+
+```text
+Records matching ERROR: 2
+```
+
+Or omit the optional level:
+
+```bash
+python loglens.py --file data/sample_logs.csv
+```
+
+Expected result:
+
+```text
+Records matching ALL: 6
+```
+
+To see valid command-line options:
+
+```bash
+python loglens.py --help
+```
+
+LogLens only counts records. It does not repair or modify your file, and it does not diagnose the cause of any problems in your system. It does not transmit, upload, or store the input data outside the user's computer.
 
 ## Questions
 
-If something doesn't work, just contact the developers or create an issue. Make sure you describe the problem so somebody can help. This is a basic tool, so the instructions should be pretty obvious.
+If LogLens does not work as expected, review [INSTALL.md](docs/INSTALL.md), then contact the developers or open an issue in this repository. 
+Please provide a description of the problem, and sanitized minimal example (command ran and error received) if possible. Ensure that it does not share private or sensitive log data in a publicly.
