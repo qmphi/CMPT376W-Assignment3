@@ -57,4 +57,4 @@ LogLens only counts records. It does not repair or modify your file, and it does
 ## Questions
 
 If LogLens does not work as expected, review [INSTALL.md](docs/INSTALL.md), then contact the developers or open an issue in this repository. 
-Please provide a description of the problem, and sanitized minimal example (command ran and error received) if possible. Ensure that it does not share private or sensitive log data in a publicly.
+Please provide a description of the problem, and sanitized minimal example (command ran and error received) if possible. Ensure that it does not share private or sensitive log data.
