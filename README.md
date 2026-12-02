@@ -1,4 +1,4 @@
-# LogLens - find all your log problems fast
+# LogLens - log record counter
 
 LogLens is a simple command-line tool that counts the records in a CSV log file by log level (`INFO`, `WARN`, or `ERROR`). It runs locally on your computer, reads your file without changing it, and does not send your data anywhere. LogLens was made for undergraduate computing students and new technical interns who understand basic CSV files and have used a terminal, but have not used LogLens before.
 
