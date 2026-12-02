@@ -12,7 +12,7 @@ Refer to [INSTALL.md](docs/INSTALL.md) for full setup instructions.
 
 ## Get started
 
-To get started, et the project files by cloning this repository or downloading it as a ZIP file from GitHub, then extract the ZIP if you downloaded one. Next open a terminal in the repository root (contains `loglens.py`). Continue to [Using the program](#using-the-program)
+To get started, get the project files by cloning this repository or downloading it as a ZIP file from GitHub, then extract the ZIP if you downloaded one. Next open a terminal in the repository root (contains `loglens.py`). Continue to [Using the program](#using-the-program)
 
 ## Input format
 
@@ -52,7 +52,7 @@ To see valid command-line options:
 python loglens.py --help
 ```
 
-LogLens only counts records. It does not repair or modify your file, and it does not diagnose the cause of any problems in your system. It does not transmit, upload, or store the input data outside the user's computer.
+LogLens only counts records. It does not repair or modify your file, and it does not diagnose the cause of any problems in your system. It runs locally and does not transmit, upload, or store the input data outside the user's computer.
 
 ## Questions
 
